@@ -1,14 +1,15 @@
 # Poker Faces
 
+[**Open a table**](https://poker.orangecloud.vn/) &nbsp; · &nbsp; [Quick start](#quick-start) · [Stack](#stack) · [Docs](#docs)
+
+Private Texas Hold’em tables for friends, with play chips only and no real-money transactions.
+
+Tạo bàn riêng và mời bạn bè chơi Texas Hold’em trực tuyến bằng chip ảo. Chip không quy đổi thành tiền.
+
+> **Try it** · Create a private table, send the invite to friends and play a hand together. Chips have no cash value.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-gold.svg)](LICENSE)
-[![Live demo](https://img.shields.io/badge/demo-poker.orangecloud.vn-emerald)](https://poker.orangecloud.vn)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Sycule-yellow?logo=buy-me-a-coffee&logoColor=white)](https://buymeacoffee.com/Sycule)
-
-**Open-source** private play-money Texas Hold'em for friends. **Your table. Your people.**
-
-Live app: [https://poker.orangecloud.vn](https://poker.orangecloud.vn)
-
-Virtual chips only. No purchases, cash-out, wallets, or real-money language.
 
 ## Open source
 
